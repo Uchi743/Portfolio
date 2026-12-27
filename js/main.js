@@ -475,6 +475,7 @@
     if(!window.location.pathname.includes('/work/')) return;
 
     const projects = [
+      { href:'sneaker-concept.html',    name:'Sneaker Concept',    tags:'Product · 3D · Motion',  media:'../assets/work/sneaker-concept/card.mp4?v=9' },
       { href:'jean-paul-gaultier.html', name:'Jean Paul Gaultier', tags:'Cinematic · 3D · Luxury', media:'../assets/work/JEAN PAUL GAUTIER/preview_web.mp4?v=9' },
       { href:'ledger.html',             name:'Ledger',             tags:'Motion · 3D · Branding', media:'../assets/work/LEDGER/ledger_hero_web.mp4?v=9' },
       { href:'vibram.html',             name:'Vibram Light ID',    tags:'Product · 3D · Lighting',media:'../assets/work/VIBRAM/3_web.mp4?v=9' },
@@ -496,6 +497,7 @@
 
     // Curated still frames (same covers as the home grid) used as poster images
     const covers = {
+      'sneaker-concept.html':'../assets/work/sneaker-concept/cover.jpg',
       'jean-paul-gaultier.html':'../assets/work/JEAN PAUL GAUTIER/cover.jpg',
       'ledger.html':'../assets/work/LEDGER/IMAGE/1.png',
       'vibram.html':'../assets/work/VIBRAM/light_id_web.jpg',
