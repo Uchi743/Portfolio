@@ -475,24 +475,24 @@
     if(!window.location.pathname.includes('/work/')) return;
 
     const projects = [
-      { href:'sneaker-concept.html',    name:'Sneaker Concept',    tags:'Product · 3D · Motion',  media:'../assets/work/sneaker-concept/card.mp4?v=9' },
-      { href:'jean-paul-gaultier.html', name:'Jean Paul Gaultier', tags:'Cinematic · 3D · Luxury', media:'../assets/work/JEAN PAUL GAUTIER/preview_web.mp4?v=9' },
-      { href:'ledger.html',             name:'Ledger',             tags:'Motion · 3D · Branding', media:'../assets/work/LEDGER/ledger_hero_web.mp4?v=9' },
-      { href:'vibram.html',             name:'Vibram Light ID',    tags:'Product · 3D · Lighting',media:'../assets/work/VIBRAM/3_web.mp4?v=9' },
-      { href:'lgc-rising.html',         name:'LGC Rising',         tags:'Motion · 3D',            media:'../assets/work/lgc-rising/lgc_broadcast_web.mp4?v=9' },
-      { href:'formule-1.html',          name:'Formula 1 3D',       tags:'CGI · Sport',            media:'../assets/work/formule 1/FORMULE1ROAD.DetailLightingOnly.mp4?v=9' },
-      { href:'windows.html',            name:'Windows',            tags:'3D Motion',              media:'../assets/work/Windows/new_win_compressed.mp4?v=9' },
-      { href:'apple.html',              name:'Apple',              tags:'Motion · 3D',            media:'../assets/work/apple/apple_cable_web.mp4?v=9' },
-      { href:'burberry.html',           name:'Burberry',           tags:'Fashion · 3D',           media:'../assets/work/burberry/burberry_new.mp4?v=9' },
-      { href:'oakley.html',             name:'Oakley',             tags:'Sport · 3D',             media:'../assets/work/Oakley/oakley.mp4?v=9' },
-      { href:'guerlain.html',           name:'Guerlain',           tags:'Luxury · 3D',            media:'../assets/work/guerlain/1INSTADISLOQUE_2.mp4?v=9' },
-      { href:'mbappe-nike.html',        name:'Mbappé Nike',        tags:'Sport · Motion',         media:'../assets/work/MBAPPE nike/mbappe.mp4?v=9' },
-      { href:'cardze.html',             name:'Cardze',             tags:'Motion · Branding',      media:'../assets/work/Cardze/CLONER bis.mp4?v=9' },
-      { href:'valorant-omen.html',      name:'Valorant Omen',      tags:'Cinematic · CGI',        media:'../assets/work/Valorant Omen cinematic/walk_web.mp4?v=9' },
-      { href:'vivienne-westwood-bag.html', name:'Vivienne Westwood', tags:'Fashion · 3D',         media:'../assets/work/Vivienne westwood/gif1.mp4?v=9' },
-      { href:'thermos.html',            name:'Thermos',            tags:'Product · 3D',           media:'../assets/work/thermos/thermos_web.mp4?v=9' },
-      { href:'truck.html',              name:'Truck',              tags:'3D Motion',              media:'../assets/work/TRUCK/TESTT1_web.mp4?v=9' },
-      { href:'prada.html',              name:'Prada Monolith',     tags:'Fashion · 3D',           media:'../assets/work/prada/prada_top_web.mp4?v=9' }
+      { href:'sneaker-concept.html',    name:'Sneaker Concept',    tags:'Product · 3D · Motion',  media:'../assets/work/sneaker-concept/card.mp4?v=10' },
+      { href:'jean-paul-gaultier.html', name:'Jean Paul Gaultier', tags:'Cinematic · 3D · Luxury', media:'../assets/work/JEAN PAUL GAUTIER/preview_web.mp4?v=10' },
+      { href:'ledger.html',             name:'Ledger',             tags:'Motion · 3D · Branding', media:'../assets/work/LEDGER/ledger_hero_web.mp4?v=10' },
+      { href:'vibram.html',             name:'Vibram Light ID',    tags:'Product · 3D · Lighting',media:'../assets/work/VIBRAM/3_web.mp4?v=10' },
+      { href:'lgc-rising.html',         name:'LGC Rising',         tags:'Motion · 3D',            media:'../assets/work/lgc-rising/lgc_broadcast_web.mp4?v=10' },
+      { href:'formule-1.html',          name:'Formula 1 3D',       tags:'CGI · Sport',            media:'../assets/work/formule 1/FORMULE1ROAD.DetailLightingOnly.mp4?v=10' },
+      { href:'windows.html',            name:'Windows',            tags:'3D Motion',              media:'../assets/work/Windows/new_win_compressed.mp4?v=10' },
+      { href:'apple.html',              name:'Apple',              tags:'Motion · 3D',            media:'../assets/work/apple/apple_cable_web.mp4?v=10' },
+      { href:'burberry.html',           name:'Burberry',           tags:'Fashion · 3D',           media:'../assets/work/burberry/burberry_new.mp4?v=10' },
+      { href:'oakley.html',             name:'Oakley',             tags:'Sport · 3D',             media:'../assets/work/Oakley/oakley.mp4?v=10' },
+      { href:'guerlain.html',           name:'Guerlain',           tags:'Luxury · 3D',            media:'../assets/work/guerlain/1INSTADISLOQUE_2.mp4?v=10' },
+      { href:'mbappe-nike.html',        name:'Mbappé Nike',        tags:'Sport · Motion',         media:'../assets/work/MBAPPE nike/mbappe.mp4?v=10' },
+      { href:'cardze.html',             name:'Cardze',             tags:'Motion · Branding',      media:'../assets/work/Cardze/CLONER bis.mp4?v=10' },
+      { href:'valorant-omen.html',      name:'Valorant Omen',      tags:'Cinematic · CGI',        media:'../assets/work/Valorant Omen cinematic/walk_web.mp4?v=10' },
+      { href:'vivienne-westwood-bag.html', name:'Vivienne Westwood', tags:'Fashion · 3D',         media:'../assets/work/Vivienne westwood/gif1.mp4?v=10' },
+      { href:'thermos.html',            name:'Thermos',            tags:'Product · 3D',           media:'../assets/work/thermos/thermos_web.mp4?v=10' },
+      { href:'truck.html',              name:'Truck',              tags:'3D Motion',              media:'../assets/work/TRUCK/TESTT1_web.mp4?v=10' },
+      { href:'prada.html',              name:'Prada Monolith',     tags:'Fashion · 3D',           media:'../assets/work/prada/prada_top_web.mp4?v=10' }
     ];
 
     // Curated still frames (same covers as the home grid) used as poster images
